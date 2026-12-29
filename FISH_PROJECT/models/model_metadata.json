@@ -1,0 +1,76 @@
+{
+  "model_version": "fish-screening-svm-1.2",
+  "created_utc": "2026-12-29T13:45:59+00:00",
+  "pipeline": "image -> backbone-specific preprocessing -> EfficientNetB0 GAP(1280) -> original + horizontal-flip augmentation -> StandardScaler -> PCA",
+  "cnn": {
+    "name": "EfficientNetB0",
+    "weights": "imagenet",
+    "feature_dim": 1280,
+    "image_size": [
+      224,
+      224
+    ],
+    "note": "Pretrained on ImageNet, used as a fixed feature extractor; not trained to diagnose fish diseases."
+  },
+  "seed": 42,
+  "augmentation": [
+    "horizontal_flip"
+  ],
+  "class_names": [
+    "Bacterial diseases - Aeromoniasis",
+    "Bacterial gill disease",
+    "Bacterial Red disease",
+    "Fungal diseases Saprolegniasis",
+    "Healthy Fish",
+    "Parasitic diseases",
+    "Viral diseases White tail disease"
+  ],
+  "data": {
+    "n_train_subset": 3337,
+    "n_validation_subset": 835,
+    "n_final_fit_images": 8344,
+    "train_images_removed_for_test_overlap": 1083,
+    "keep_overlap": false
+  },
+  "pca": {
+    "variance_target": 0.95,
+    "n_components": 584,
+    "explained_variance": 0.950067937374115
+  },
+  "svm": {
+    "kernel": "rbf",
+    "C": 10,
+    "gamma": 0.001,
+    "probability": "Platt scaling (approximate)"
+  },
+  "validation_metrics_final_model": {
+    "accuracy": 0.9904191616766467,
+    "macro_f1": 0.9905186830838513
+  },
+  "selected_validation_model": {
+    "pca_variance": 0.95,
+    "n_components": 563,
+    "kernel": "rbf",
+    "C": 10,
+    "gamma": 0.001,
+    "val_macro_f1": 0.9905186830838513,
+    "val_accuracy": 0.9904191616766467
+  },
+  "alternative_validation_model": {
+    "pca_variance": null,
+    "n_components": 1280,
+    "kernel": "rbf",
+    "C": 10,
+    "gamma": 0.001,
+    "val_macro_f1": 0.9893418357859245,
+    "val_accuracy": 0.9892215568862276
+  },
+  "ood_threshold": 36.74380920410156,
+  "low_confidence_threshold": 0.6,
+  "library_versions": {
+    "python": "3.14.6",
+    "tensorflow": "2.22.0-rc0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.2"
+  }
+}

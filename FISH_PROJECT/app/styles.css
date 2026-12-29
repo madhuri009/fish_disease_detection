@@ -1,0 +1,8 @@
+.main-title { margin-bottom: 0; }
+.result-card {
+  border: 1px solid #c9d6e2; border-left: 6px solid #1f77b4; border-radius: 8px;
+  padding: 14px 18px; margin: 10px 0 16px 0; background: rgba(31, 119, 180, 0.07);
+}
+.result-label { font-size: 0.85rem; opacity: 0.75; }
+.result-value { font-size: 1.5rem; font-weight: 700; }
+.result-score { font-size: 0.9rem; opacity: 0.85; }

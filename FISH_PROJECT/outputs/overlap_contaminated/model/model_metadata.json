@@ -1,0 +1,62 @@
+{
+  "model_version": "fish-mnv2-pca-svm-1.0",
+  "created_utc": "2026-12-29T10:25:08+00:00",
+  "pipeline": "image -> preprocess(224x224, [-1,1]) -> MobileNetV2 GAP(1280) -> StandardScaler -> PCA -> SVM",
+  "cnn": {
+    "name": "MobileNetV2",
+    "weights": "imagenet",
+    "feature_dim": 1280,
+    "image_size": [
+      224,
+      224
+    ],
+    "note": "Pretrained on ImageNet, used as a fixed feature extractor; not trained to diagnose fish diseases."
+  },
+  "seed": 42,
+  "class_names": [
+    "Bacterial diseases - Aeromoniasis",
+    "Bacterial gill disease",
+    "Fungal diseases Saprolegniasis",
+    "Healthy Fish",
+    "Viral diseases White tail disease"
+  ],
+  "data": {
+    "n_train_subset": 1000,
+    "n_validation_subset": 250,
+    "n_final_fit_images": 1250,
+    "train_images_removed_for_test_overlap": 0,
+    "keep_overlap": true
+  },
+  "pca": {
+    "variance_target": 0.9,
+    "n_components": 326,
+    "explained_variance": 0.9001583456993103
+  },
+  "svm": {
+    "kernel": "rbf",
+    "C": 100,
+    "gamma": 0.001,
+    "probability": "Platt scaling (approximate)"
+  },
+  "validation_metrics_final_model": {
+    "accuracy": 0.916,
+    "macro_f1": 0.916101731106496
+  },
+  "best_without_pca_on_validation": {
+    "pca_variance": null,
+    "n_components": 1280,
+    "kernel": "rbf",
+    "C": 10,
+    "gamma": "scale",
+    "val_macro_f1": 0.9121280029726769,
+    "val_accuracy": 0.912
+  },
+  "ood_threshold": 40.83381336212157,
+  "low_confidence_threshold": 0.6,
+  "library_versions": {
+    "python": "3.14.6",
+    "tensorflow": "2.22.0-rc0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.2"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "model_version": "fish-mnv2-pca-svm-1.0",
+  "n_test_images": 500,
+  "main_model_accuracy": 1.0,
+  "confusion_matrix": [
+    [
+      100,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      100,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      100,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      100,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      100
+    ]
+  ],
+  "class_names": [
+    "Bacterial diseases - Aeromoniasis",
+    "Bacterial gill disease",
+    "Fungal diseases Saprolegniasis",
+    "Healthy Fish",
+    "Viral diseases White tail disease"
+  ],
+  "no_pca_accuracy": 0.998
+}

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.ipynb_checkpoints/
+
+# Dataset (large and possibly private: do not push to GitHub)
+train/
+Test/
+
+# Generated artifacts
+models/*.joblib
+outputs/cache/
+outputs/predictions/
+outputs/reports/
+outputs/charts/
+outputs/*.csv
+*.tmp

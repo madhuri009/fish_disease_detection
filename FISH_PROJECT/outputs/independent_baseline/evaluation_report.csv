@@ -1,0 +1,17 @@
+model,class,precision,recall,f1,support
+CNN + PCA + SVM (main),Bacterial diseases - Aeromoniasis,0.8309859154929577,0.59,0.6900584795321637,100
+CNN + PCA + SVM (main),Bacterial gill disease,0.851063829787234,0.8,0.8247422680412371,100
+CNN + PCA + SVM (main),Fungal diseases Saprolegniasis,0.7252747252747253,0.66,0.6910994764397905,100
+CNN + PCA + SVM (main),Healthy Fish,0.5823529411764706,0.99,0.7333333333333333,100
+CNN + PCA + SVM (main),Viral diseases White tail disease,0.7567567567567568,0.56,0.6436781609195402,100
+CNN + PCA + SVM (main),macro avg,0.749286833697629,0.72,0.716582343653213,500
+CNN + PCA + SVM (main),weighted avg,0.7492868336976289,0.72,0.7165823436532129,500
+CNN + PCA + SVM (main),accuracy,,,0.72,500
+"CNN + SVM (no PCA, comparison)",Bacterial diseases - Aeromoniasis,0.7777777777777778,0.63,0.6961325966850829,100
+"CNN + SVM (no PCA, comparison)",Bacterial gill disease,0.8383838383838383,0.83,0.8341708542713567,100
+"CNN + SVM (no PCA, comparison)",Fungal diseases Saprolegniasis,0.6698113207547169,0.71,0.6893203883495146,100
+"CNN + SVM (no PCA, comparison)",Healthy Fish,0.6689655172413793,0.97,0.7918367346938775,100
+"CNN + SVM (no PCA, comparison)",Viral diseases White tail disease,0.7391304347826086,0.51,0.6035502958579881,100
+"CNN + SVM (no PCA, comparison)",macro avg,0.7388137777880642,0.7299999999999999,0.7230021739715641,500
+"CNN + SVM (no PCA, comparison)",weighted avg,0.7388137777880642,0.73,0.7230021739715641,500
+"CNN + SVM (no PCA, comparison)",accuracy,,,0.73,500
